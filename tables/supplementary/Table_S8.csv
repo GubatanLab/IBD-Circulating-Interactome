@@ -1,0 +1,9 @@
+﻿Comparison,n,Cell AUROC,Cell q,LR AUROC,LR q
+UC diagnosis,117,0.939,0.0015,0.985,0.0015
+CD diagnosis,157,0.935,0.0015,0.975,0.0015
+UC inflammation,87,0.544,0.1750,0.630,0.0300
+CD inflammation,127,0.674,0.0032,0.766,0.0015
+Anti-TNF,85,0.699,0.0059,0.683,0.0076
+Vedolizumab,35,0.658,0.0658,0.628,0.0909
+Ustekinumab,38,0.783,0.0064,0.764,0.0053
+Pooled biologics,158,0.609,0.0271,0.658,0.0040

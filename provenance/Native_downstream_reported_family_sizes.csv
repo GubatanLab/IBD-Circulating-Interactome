@@ -1,0 +1,8 @@
+space,analysis,rows_per_layer,family_rows_both_layers,source
+cell_cell,TF,42393,84786,updated_downstream_BH_20261020/Results_summary.json
+cell_cell,gene,1207273,2414546,updated_downstream_BH_20261020/Results_summary.json
+cell_cell,module,405,810,updated_downstream_BH_20261020/Results_summary.json
+ligand_receptor,TF,22949,45898,updated_downstream_BH_20261020/Results_summary.json
+ligand_receptor,gene,29831,59662,updated_downstream_BH_20261020/Results_summary.json
+ligand_receptor,module,2313,4626,updated_downstream_BH_20261020/Results_summary.json
+ligand_receptor,program,630,1260,updated_downstream_BH_20261020/Results_summary.json

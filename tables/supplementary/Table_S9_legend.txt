@@ -1,0 +1,2 @@
+Supplementary Table S9 Unsupervised patient structure and stability
+All fits include 244 patients. Bootstrap ARI repeats preprocessing, fitting and cluster-number selection. Raw–corrected ARI measures within-cohort agreement between expression layers rather than independent replication.

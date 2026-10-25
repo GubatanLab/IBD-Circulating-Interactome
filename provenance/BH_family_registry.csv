@@ -1,0 +1,11 @@
+analysis,family_boundary,scope,interpretation
+Direct clinical,Comparison × space × RNA layer,16 corrected primary and 16 raw families. All eligible routes or exact contexts.,Pretest eligibility failures excluded. Constant scores retained with p=1.
+Native gene DE,Comparison × directional contrast,All tested genes across admitted populations.,"Strict joint flags combine gene, activity and target criteria. They are not pair-level FDR."
+Native downstream,"Space × outcome class, across comparisons and both layers","TF resources enter together. Quality models separate. Cellular classes: TF, gene, module and enrichment. Molecular additionally includes programs.",Planned nonestimable rows contribute p=1 but display missing q. Native candidate selection remains uncorrected by downstream BH.
+Primary therapy coupling,Comparison × outcome class × RNA layer,Complete molecular families. TF resources combined. Quality families separate.,No clinical-significance entry filter. Planned nonestimable hypotheses retained in multiplicity.
+Receiver clinical tests,Declared clinical outcome class and branch,Separate from score–outcome coupling. Therapy branch separates comparison and layer.,Clinical TF/gene changes are not evidence of coupling to a particular interaction.
+Secondary therapy coupling,Comparison × outcome class × RNA layer,32 families: four comparisons × four classes × two layers. Original sizes retained.,Secondary estimates do not replace primary results. Their union is not one FDR-controlled set.
+Therapy Reactome,"Comparison, across eligible terms and association directions","Actual tested target background, terms of 5–500 genes, including zero overlap.",Exploratory enrichment after association testing. Not a new test of curated theme labels.
+Supervised ridge,All comparisons × spaces × RNA layers,One family of 32 permutation tests.,Overall predictability. Not a test of incremental performance beyond covariates.
+Cluster associations,All comparisons × spaces × RNA layers,One separate family of 32 label-permutation tests.,Post-clustering clinical association. No validated endotype inference.
+Targeted panels,Comparison × space × RNA layer within fixed external panel,Secondary BH retains original direct effects and p values.,Does not replace full-family BH or select prediction features.

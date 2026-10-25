@@ -1,0 +1,33 @@
+comparison,comparison_label,space,layer,full_family_tested,full_family_significant,panel_tested,panel_significant_full_BH,panel_significant_targeted_BH,newly_significant,no_longer_significant,net_change,full_family_significant_outside_panel,targeted_ambient_same_direction,targeted_ambient_and_influence_stable,targeted_native_same_direction,targeted_broad_annotation,min_targeted_q,n_patients_min,n_patients_max,panel_unique_LR_tested,targeted_unique_LR_significant
+UC_vs_Control,UC diagnosis,cell_cell,corrected,36,18,8,5,5,0,0,0,13,2,2,0,0,0.00013685143051947918,116,117,,
+UC_vs_Control,UC diagnosis,cell_cell,raw,36,18,8,3,3,0,0,0,15,2,2,0,0,0.0070538902183464001,116,117,,
+CD_vs_Control,CD diagnosis,cell_cell,corrected,49,13,12,2,2,0,0,0,11,2,2,0,0,0.0002027845106065094,37,157,,
+CD_vs_Control,CD diagnosis,cell_cell,raw,49,15,12,3,3,0,0,0,12,2,2,0,0,0.012205158635021199,37,157,,
+UC_Inflamed_vs_Noninflamed,UC inflammation,cell_cell,corrected,36,0,8,0,0,0,0,0,0,0,0,0,0,0.62857119507567782,86,87,,
+UC_Inflamed_vs_Noninflamed,UC inflammation,cell_cell,raw,36,0,8,0,0,0,0,0,0,0,0,0,0,0.37163874212376213,86,87,,
+CD_Inflamed_vs_Noninflamed,CD inflammation,cell_cell,corrected,49,2,12,0,0,0,0,0,2,0,0,0,0,0.23418209716710081,26,127,,
+CD_Inflamed_vs_Noninflamed,CD inflammation,cell_cell,raw,49,19,12,2,0,0,2,-2,17,0,0,0,0,0.063077964585325205,26,127,,
+AntiTNF_Nonresponder_vs_Responder,Anti-TNF proxy,cell_cell,corrected,36,0,8,0,0,0,0,0,0,0,0,0,0,0.15593155852423279,83,85,,
+AntiTNF_Nonresponder_vs_Responder,Anti-TNF proxy,cell_cell,raw,36,0,8,0,0,0,0,0,0,0,0,0,0,0.88121690201573932,83,85,,
+Vedolizumab_Nonresponder_vs_Responder,Vedolizumab proxy,cell_cell,corrected,16,0,8,0,0,0,0,0,0,0,0,0,0,0.84523826692196369,35,35,,
+Vedolizumab_Nonresponder_vs_Responder,Vedolizumab proxy,cell_cell,raw,16,0,8,0,0,0,0,0,0,0,0,0,0,0.69858549958164229,35,35,,
+Ustekinumab_Responder_vs_Nonresponder,Ustekinumab proxy,cell_cell,corrected,36,13,8,4,4,0,0,0,9,3,3,4,0,0.0010218072504728001,38,38,,
+Ustekinumab_Responder_vs_Nonresponder,Ustekinumab proxy,cell_cell,raw,36,16,8,4,4,0,0,0,12,3,3,4,0,0.0019055760842975999,38,38,,
+Pooled_Biologic_Nonresponder_vs_Responder,Pooled biologic proxy,cell_cell,corrected,36,0,8,0,0,0,0,0,0,0,0,0,0,0.79251612289206053,156,158,,
+Pooled_Biologic_Nonresponder_vs_Responder,Pooled biologic proxy,cell_cell,raw,36,2,8,0,0,0,0,0,2,0,0,0,0,0.59275312432897331,156,158,,
+UC_vs_Control,UC diagnosis,ligand_receptor,corrected,5264,1945,60,17,17,0,0,0,1928,1,1,0,8,5.1928747234489767e-05,42,117,8,4
+UC_vs_Control,UC diagnosis,ligand_receptor,raw,5264,1918,60,15,7,0,8,-8,1903,1,1,0,1,0.042808152911698004,42,117,8,1
+CD_vs_Control,CD diagnosis,ligand_receptor,corrected,7553,1787,56,14,14,0,0,0,1773,6,6,0,6,1.2226510931423131e-05,31,157,6,3
+CD_vs_Control,CD diagnosis,ligand_receptor,raw,7553,1271,56,10,11,1,0,1,1261,6,6,0,4,0.022260685530804,31,157,6,3
+UC_Inflamed_vs_Noninflamed,UC inflammation,ligand_receptor,corrected,5246,3,64,0,0,0,0,0,3,0,0,0,0,0.69258210741721049,28,87,7,0
+UC_Inflamed_vs_Noninflamed,UC inflammation,ligand_receptor,raw,5246,6,64,0,0,0,0,0,6,0,0,0,0,0.82869334491037816,28,87,7,0
+CD_Inflamed_vs_Noninflamed,CD inflammation,ligand_receptor,corrected,7516,768,51,1,0,0,1,-1,767,0,0,0,0,0.081578678976827093,23,127,6,0
+CD_Inflamed_vs_Noninflamed,CD inflammation,ligand_receptor,raw,7516,830,51,0,0,0,0,0,830,0,0,0,0,0.41364939041061749,23,127,6,0
+AntiTNF_Nonresponder_vs_Responder,Anti-TNF proxy,ligand_receptor,corrected,5074,20,41,0,0,0,0,0,20,0,0,0,0,0.34749427913748138,42,85,7,0
+AntiTNF_Nonresponder_vs_Responder,Anti-TNF proxy,ligand_receptor,raw,5074,31,41,0,0,0,0,0,31,0,0,0,0,0.11744178762361851,42,85,7,0
+Vedolizumab_Nonresponder_vs_Responder,Vedolizumab proxy,ligand_receptor,corrected,2958,39,35,0,0,0,0,0,39,0,0,0,0,0.27033360827606467,35,35,6,0
+Vedolizumab_Nonresponder_vs_Responder,Vedolizumab proxy,ligand_receptor,raw,2958,21,35,0,0,0,0,0,21,0,0,0,0,0.69579235669279038,35,35,6,0
+Ustekinumab_Responder_vs_Nonresponder,Ustekinumab proxy,ligand_receptor,corrected,5048,174,50,0,0,0,0,0,174,0,0,0,0,0.19279892519398401,31,38,6,0
+Ustekinumab_Responder_vs_Nonresponder,Ustekinumab proxy,ligand_receptor,raw,5048,246,50,0,0,0,0,0,246,0,0,0,0,0.124574530195505,31,38,6,0
+Pooled_Biologic_Nonresponder_vs_Responder,Pooled biologic proxy,ligand_receptor,corrected,5147,293,35,2,2,0,0,0,291,0,0,0,1,0.0014184028873812386,92,158,4,1
+Pooled_Biologic_Nonresponder_vs_Responder,Pooled biologic proxy,ligand_receptor,raw,5147,287,35,0,0,0,0,0,287,0,0,0,0,0.51368444730997276,92,158,4,0

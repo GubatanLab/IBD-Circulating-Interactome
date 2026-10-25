@@ -1,0 +1,2 @@
+Supplementary Table S13 Model specification registry
+Models operate on patient-level observations. Cellular routes and molecular contexts retain separate measurements and hypotheses. Every composition ratio is log[(category count+0.5)/(Monocyte count+0.5)]. Capture and repertoire measurements are absent from these fitted designs. Direct clinical models do not adjust for composition. The full Methods define nonestimable-test handling and evidence tiers.

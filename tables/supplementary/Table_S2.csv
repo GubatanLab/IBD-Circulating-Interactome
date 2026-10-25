@@ -1,0 +1,9 @@
+﻿Contrast,Numerator,n,Denominator,n,Additional terms
+CD vs control,CD,127,Control,30,None
+UC vs control,UC,87,Control,30,None
+CD inflammation,Inflamed,72,Noninflamed,55,None
+UC inflammation,Inflamed,57,Noninflamed,30,None
+Anti-TNF proxy,Inflamed,49,Noninflamed,36,Diagnosis
+Vedolizumab proxy,Inflamed,26,Noninflamed,9,Diagnosis
+Ustekinumab proxy,Noninflamed,18,Inflamed,20,Diagnosis
+Pooled biologics,Inflamed,95,Noninflamed,63,Diagnosis + drug

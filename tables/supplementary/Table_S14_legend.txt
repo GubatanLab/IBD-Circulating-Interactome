@@ -1,0 +1,2 @@
+Supplementary Table S14 BH family registry
+Full-family BH with q≤0.05 remains primary. Families retain their original tested universes. Raw/corrected agreement and cross-resource agreement are stability annotations, not independent replication. Family sizes for the direct, native downstream and primary/secondary therapy branches are provided as machine-readable tables in Source Data 20. A family boundary is an analysis-specific multiplicity definition, not a claim of manuscript-wide error control.

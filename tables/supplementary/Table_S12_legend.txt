@@ -1,0 +1,2 @@
+Supplementary Table S12 Key resources table
+Catalog identifiers follow the source protocol. Computational resource snapshots, versions and hashes accompany the archives. Baseline-only genetic resources are documented in the supplement.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite the associated manuscript when published."
+title: "Systems immunology reveals cellular and molecular remodeling of the circulating interactome in inflammatory bowel disease"
+type: software
+version: 0.1.0-preparation
+date-released: 2026-10-25
+authors:
+  - family-names: Canas
+    given-names: Jorge
+  - family-names: Zhou
+    given-names: Yuxi
+  - family-names: Nielsen
+    given-names: Ole
+  - family-names: Peterson
+    given-names: Kathryn
+  - family-names: Gubatan
+    given-names: John
+repository-code: "https://github.com/GubatanLab/IBD-Circulating-Interactome"

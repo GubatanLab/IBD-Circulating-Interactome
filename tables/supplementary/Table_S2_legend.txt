@@ -1,0 +1,2 @@
+Supplementary Table S2 Clinical comparison directions and cohort sizes
+The numerator and denominator define the stored coefficient sign. Native models include age and sex, add diagnosis in individual drug strata, and add diagnosis and biologic class in the pooled stratum. Current downstream models additionally adjust population composition and, for coupling, receiver activation and clinical labels as specified in the current main STAR Methods. Values are candidate cohort sizes. Eligible patients vary by population and hypothesis.

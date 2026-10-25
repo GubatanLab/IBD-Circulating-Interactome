@@ -1,0 +1,2 @@
+Supplementary Table S4 Direct molecular context score associations
+Discoveries require corrected BH q≤0.05. Paired means same-direction BH support in raw and corrected expression. Higher refers to disease versus control or inflamed versus noninflamed, with ustekinumab reversed for display. Counts refer to sender/receiver-specific molecular contexts, not unique identities or identity-level FDR.

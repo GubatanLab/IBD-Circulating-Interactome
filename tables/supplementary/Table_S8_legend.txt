@@ -1,0 +1,2 @@
+Supplementary Table S8 Clinical prediction in corrected expression
+AUROC was calculated from averaged held-out predictions. BH q values test overall combined-model predictability rather than incremental value. Drug strata compare inflammation groups. Source Data 14 contains raw-expression, SVM, reference, interval and fold results.

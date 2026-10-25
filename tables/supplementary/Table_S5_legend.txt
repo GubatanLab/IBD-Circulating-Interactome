@@ -1,0 +1,2 @@
+Supplementary Table S5 Native joint evidence yields
+Counts refer to the gene, target and activity joint screen in STAR Methods, not interaction-level FDR. Slashes separate the directions listed in the first column. Ustekinumab is displayed with inflamed first, reversing the stored contrast order. Both directions remain available. Cohorts overlap, and yields depend on coverage and receiver-target eligibility. Zero denotes no qualifying candidate rather than absent communication.

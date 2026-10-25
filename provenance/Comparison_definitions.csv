@@ -1,0 +1,9 @@
+run_id,field,numerator,denominator,diagnosis,drug,group_a,group_b,requested_direction,n_patients,n_numerator,n_denominator,covariates,p_val_adj,BH_threshold,logFC_threshold,min_cells,min_sample_prop,fraction_cutoff,top_n_target
+CD_vs_Control,Diagnosis1,CD,Control,,,GroupA,GroupB,CD minus Control,157,127,30,Age;Sex,True,0.05,0.25,10,0.5,0.05,250
+UC_vs_Control,Diagnosis1,UC,Control,,,GroupA,GroupB,UC minus Control,117,87,30,Age;Sex,True,0.05,0.25,10,0.5,0.05,250
+UC_Inflamed_vs_Noninflamed,Inflammation1,Inflamed,Noninflamed,UC,,GroupA,GroupB,Inflamed minus Noninflamed,87,57,30,Age;Sex,True,0.05,0.25,10,0.5,0.05,250
+CD_Inflamed_vs_Noninflamed,Inflammation1,Inflamed,Noninflamed,CD,,GroupA,GroupB,Inflamed minus Noninflamed,127,72,55,Age;Sex,True,0.05,0.25,10,0.5,0.05,250
+AntiTNF_Nonresponder_vs_Responder,Inflammation1,Inflamed,Noninflamed,,AntiTNF,GroupA,GroupB,Inflamed minus Noninflamed,85,49,36,Age;Sex;Diagnosis1,True,0.05,0.25,10,0.5,0.05,250
+Vedolizumab_Nonresponder_vs_Responder,Inflammation1,Inflamed,Noninflamed,,Vedolizumab,GroupA,GroupB,Inflamed minus Noninflamed,35,26,9,Age;Sex;Diagnosis1,True,0.05,0.25,10,0.5,0.05,250
+Ustekinumab_Responder_vs_Nonresponder,Inflammation1,Noninflamed,Inflamed,,Ustekinumab,GroupA,GroupB,Noninflamed minus Inflamed,38,18,20,Age;Sex;Diagnosis1,True,0.05,0.25,10,0.5,0.05,250
+Pooled_Biologic_Nonresponder_vs_Responder,Inflammation1,Inflamed,Noninflamed,,POOLED,GroupA,GroupB,Inflamed minus Noninflamed,158,95,63,Age;Sex;Diagnosis1;Biologic,True,0.05,0.25,10,0.5,0.05,250

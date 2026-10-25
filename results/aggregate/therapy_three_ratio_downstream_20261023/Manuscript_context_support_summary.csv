@@ -1,0 +1,5 @@
+stratum,TF_primary_paired_BH_links,TF_corrected_BH_links,TF_raw_BH_links,TF_paired_BH_links,TF_retained_paired_links,TF_gained_paired_links,TF_lost_paired_links,gene_primary_paired_BH_links,gene_corrected_BH_links,gene_raw_BH_links,gene_paired_BH_links,gene_retained_paired_links,gene_gained_paired_links,gene_lost_paired_links,program_primary_paired_BH_links,program_corrected_BH_links,program_raw_BH_links,program_paired_BH_links,program_retained_paired_links,program_gained_paired_links,program_lost_paired_links,module_primary_paired_BH_links,module_corrected_BH_links,module_raw_BH_links,module_paired_BH_links,module_retained_paired_links,module_gained_paired_links,module_lost_paired_links
+Anti-TNF,1,60,41,19,1,18,0,1,49,63,16,0,16,1,0,2,2,0,0,0,0,0,7,15,5,0,5,0
+Vedolizumab,0,275,496,210,0,210,0,0,277,422,191,0,191,0,0,4,12,3,0,3,0,0,57,89,52,0,52,0
+Ustekinumab,0,1,0,0,0,0,0,0,8,6,2,0,2,0,0,0,2,0,0,0,0,0,15,4,2,0,2,0
+Pooled,806,4850,5372,3802,653,3149,153,669,3910,4325,2866,574,2292,95,14,71,108,55,11,44,3,233,522,563,432,181,251,52

@@ -1,0 +1,2 @@
+Supplementary Table S10 Targeted cellular yield comparison
+Counts refer to directed cell-cell routes in ambient-corrected expression. Full family reports all eligible routes. The next columns compare BH procedures among the same fixed panel members. Both layers requires targeted BH≤0.05 in raw and corrected data with matching direction. The full-family counts outside the panel remain unchanged. Treatment rows use inflammation-based proxies. No targeted cellular gains or losses occurred in corrected expression.

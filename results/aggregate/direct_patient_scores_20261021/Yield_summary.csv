@@ -1,0 +1,13 @@
+comparison,space,layer,tests,BH_significant,higher_inflamed,higher_noninflamed,minimum_q,patient_min,patient_max,distinct_significant_LR_identities,both_layers_BH_same_direction,significant_LOO_direction_stable
+AntiTNF_Nonresponder_vs_Responder,cell_cell,corrected,36,0,0,0,0.7016920133590511,42,85,0,0.0,0
+AntiTNF_Nonresponder_vs_Responder,cell_cell,raw,36,0,0,0,0.5069151990517369,42,85,0,,0
+AntiTNF_Nonresponder_vs_Responder,ligand_receptor,corrected,5074,20,15,5,0.002271508833654426,42,85,6,16.0,20
+AntiTNF_Nonresponder_vs_Responder,ligand_receptor,raw,5074,31,24,7,0.0025155503117450695,42,85,9,,31
+UC_Inflamed_vs_Noninflamed,cell_cell,corrected,36,0,0,0,0.9829729678691987,28,87,0,0.0,0
+UC_Inflamed_vs_Noninflamed,cell_cell,raw,36,0,0,0,0.9923359541999671,28,87,0,,0
+UC_Inflamed_vs_Noninflamed,ligand_receptor,corrected,5246,3,3,0,0.00359335619430872,28,87,3,3.0,3
+UC_Inflamed_vs_Noninflamed,ligand_receptor,raw,5246,6,6,0,0.004268745682280748,28,87,5,,6
+Vedolizumab_Nonresponder_vs_Responder,cell_cell,corrected,16,0,0,0,0.8452382669219637,35,35,0,0.0,0
+Vedolizumab_Nonresponder_vs_Responder,cell_cell,raw,16,0,0,0,0.6718200277088914,35,35,0,,0
+Vedolizumab_Nonresponder_vs_Responder,ligand_receptor,corrected,2958,39,1,38,0.03820895723655446,35,35,23,13.0,39
+Vedolizumab_Nonresponder_vs_Responder,ligand_receptor,raw,2958,21,5,16,0.013463065473676782,35,35,13,,21

@@ -1,0 +1,2 @@
+Supplementary Table S6 Complete family downstream evidence in direct molecular discoveries
+Counts restrict display summaries to primary direct BH discoveries, but all eligible contexts entered the downstream families. TF counts are distinct context–TF links across resources, rather than resource-specific test rows. Stringent support adds both resources and paired quality models. These are separate analysis families and not study-wide error control.

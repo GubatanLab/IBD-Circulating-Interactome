@@ -1,0 +1,2 @@
+Supplementary Table S1 Participant characteristics
+Characteristics summarize the authoritative 244-participant analysis metadata. Age was recorded in years, and sex was encoded F/M. Interquartile limits use the 25th and 75th percentiles. The exposure rows describe the recorded categories and are not complete treatment histories. The 30 controls were coded noninflamed, but control inclusion in diagnostic comparisons did not require an inflammation label. Actual hypothesis-level sample sizes are reported in the complete test tables.

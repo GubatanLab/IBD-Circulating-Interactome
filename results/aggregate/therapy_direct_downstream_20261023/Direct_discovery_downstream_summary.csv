@@ -1,0 +1,5 @@
+comparison,direct_contexts,TF_covered_contexts,TF_corrected_context_links,TF_paired_context_links,TF_strict_context_links,paired_gene_links,paired_gene_contexts,strict_TFs,program_paired_links,module_paired_links,paired_TF_gene_intersections
+AntiTNF_Nonresponder_vs_Responder,20,14,15,1,0,1,1,,0,0,0
+Vedolizumab_Nonresponder_vs_Responder,39,17,0,0,0,0,0,,0,0,0
+Ustekinumab_Responder_vs_Nonresponder,174,88,0,0,0,0,0,,0,0,0
+Pooled_Biologic_Nonresponder_vs_Responder,293,155,1356,806,65,669,182,AR|ATF4|CREB1|E2F1|EGR1|FOXO1|FOXO3|FOXO4|GATA2|IRF1|MITF|MYC|RELA|SMAD4|SOX2|SP1|SPI1|STAT2|STAT3|TAL1|TP53|USF1,14,233,395

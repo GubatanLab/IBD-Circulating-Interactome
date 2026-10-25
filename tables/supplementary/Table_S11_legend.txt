@@ -1,0 +1,2 @@
+Supplementary Table S11 Targeted molecular yield comparison
+Counts refer to sender–receiver–ligand–receptor contexts in ambient-corrected expression. Panel full BH and panel targeted BH refer to the same eligible panel tests. Both layers requires same-direction targeted BH support in raw and corrected data. CD inflammation lost one panel discovery. No corrected molecular gains occurred. Counts of all full-family discoveries include contexts outside this panel and remain the primary results.

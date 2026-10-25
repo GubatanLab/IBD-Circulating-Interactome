@@ -1,0 +1,10 @@
+﻿Comparison,Tested,Corrected BH,Paired,"Higher disease
+or inflamed"
+UC diagnosis,36,18,14,5
+CD diagnosis,49,13,12,2
+UC inflammation,36,0,0,0
+CD inflammation,49,2,2,2
+Anti-TNF,36,0,0,0
+Vedolizumab,16,0,0,0
+Ustekinumab,36,13,11,13
+Pooled biologics,36,0,0,0

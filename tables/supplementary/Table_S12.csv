@@ -1,0 +1,31 @@
+﻿Reagent or resource,Source,Identifier
+Accuspin tubes,Sigma-Aldrich,A2055
+Ficoll,GE Healthcare,14-1440-03
+Recovery Cell Culture Freezing Medium,Gibco,12648010
+Human Single-Cell Multiplexing Kit,BD Biosciences,633781
+Rhapsody Cartridge,BD Biosciences,633733
+Rhapsody TCR/BCR Amplification Kit,BD Biosciences,665345
+Rhapsody WTA Amplification Kit,BD Biosciences,633801
+Human reference genome,BD Rhapsody workflow,GRCh38-PhiX-gencodev29
+PBMC metadata and source count files,This study,Reconciled physical cell and authoritative patient identifiers
+MultiNicheNet,Saeys laboratory,multinichenetr 2.1.0. Original scripts and scoring function hash retained in Source Data 9.
+NicheNet human priors,Saeys laboratory,Exact filenames and SHA256 values in Source Data 20 Frozen_resource_identifiers.csv.
+NicheNet,Saeys laboratory,nichenetr 2.2.1.1
+DecontX,celda package,celda 1.26.0
+Reference annotation,SingleR and celldex resources,Cached Monaco and Blueprint/ENCODE reference models
+Seurat,Satija laboratory,5.5.0
+R,R Foundation,4.5.3
+DoRothEA A/B targets,"Garcia-Alonso et al., OmniPath",Frozen high-confidence TF–target snapshot. Exact file SHA256 in Source Data 20.
+Signed signaling prior,OmniPath,"Frozen signed interactions, query and SHA256 retained. Exact file SHA256 in Source Data 20."
+Consensus LR annotation,LIANA consensus resource,Frozen pair and complex-component annotations. Exact file SHA256 in Source Data 20.
+Patient-level machine learning,"scikit-learn, this study","scikit-learn 1.9.1, nested validation and clustering code, frozen source manifests"
+CollecTRI,"Müller-Dott et al., OmniPath",Frozen signed regulon snapshot. Exact file SHA256 in Source Data 20.
+Reactome,Reactome,Frozen pathway membership snapshot. Exact file SHA256 in Source Data 20.
+Joint receiver and tensor models,This study,"Source Data 12, protocol, split, code and fitted outputs"
+RNA cohort visualization,"uwot, scran, irlba","uwot 0.2.4, scran 1.38.1, irlba 2.3.7, Source Data 9 UMAP addendum"
+SCVI–Harmony cohort visualization,"Supplied SCVI_50 reduction, harmony and uwot","Harmony 2.0.5 and uwot 0.2.4. Fifty latent dimensions, Batch adjustment and seed 20261024. Source Data 9 SCVI–Harmony addendum."
+Native DE and pseudobulk tools,Bioconductor,muscat 1.24 and edgeR 4.8.2. Per-run R session records in Source Data 9.
+Direct clinical Python environment,Recorded analysis runtime,"Python 3.12.14, numpy 2.5.3, pandas 3.0.6, scipy 1.18.1 and statsmodels 0.15.0."
+Native downstream Python environment,Recorded analysis runtime,"Python 3.12.14, numpy 2.5.4, pandas 2.3.3, scipy 1.18.1 and scikit-learn 1.9.1."
+Complete-family therapy runtime,Recorded analysis runtime,"Python 3.12.14, numpy 2.3.5 and pandas 3.0.1. SciPy patch version was not recorded in that runtime manifest."
+Final analysis and family registry,This study,"Source Data 20, Supplementary Tables S1, S13 and S14. Public GitHub release pending."

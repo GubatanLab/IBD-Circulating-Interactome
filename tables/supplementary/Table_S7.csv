@@ -1,0 +1,17 @@
+﻿Exposure,Outcome,Primary paired,Secondary corrected,Secondary raw,Secondary paired
+Anti-TNF,TF,1,60,41,19
+Anti-TNF,Gene,1,49,63,16
+Anti-TNF,Program,0,2,2,0
+Anti-TNF,Module,0,7,15,5
+Vedolizumab,TF,0,275,496,210
+Vedolizumab,Gene,0,277,422,191
+Vedolizumab,Program,0,4,12,3
+Vedolizumab,Module,0,57,89,52
+Ustekinumab,TF,0,1,0,0
+Ustekinumab,Gene,0,8,6,2
+Ustekinumab,Program,0,0,2,0
+Ustekinumab,Module,0,15,4,2
+Pooled,TF,806,4850,5372,3802
+Pooled,Gene,669,3910,4325,2866
+Pooled,Program,14,71,108,55
+Pooled,Module,233,522,563,432
