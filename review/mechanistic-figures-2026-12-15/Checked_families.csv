@@ -1,0 +1,17 @@
+comparison,space,eligible,discoveries,higher,lower,paired
+UC diagnosis,cell_cell,36,18,5,13,14
+CD diagnosis,cell_cell,49,13,2,11,12
+Active UC,cell_cell,36,0,0,0,0
+Active CD,cell_cell,49,2,2,0,2
+Anti-TNF,cell_cell,36,0,0,0,0
+Vedolizumab,cell_cell,16,0,0,0,0
+Ustekinumab,cell_cell,36,13,13,0,11
+Pooled,cell_cell,36,0,0,0,0
+UC diagnosis,ligand_receptor,5264,1945,838,1107,1324
+CD diagnosis,ligand_receptor,7553,1787,766,1021,901
+Active UC,ligand_receptor,5246,3,3,0,3
+Active CD,ligand_receptor,7516,768,523,245,484
+Anti-TNF,ligand_receptor,5074,20,15,5,16
+Vedolizumab,ligand_receptor,2958,39,1,38,13
+Ustekinumab,ligand_receptor,5048,174,159,15,143
+Pooled,ligand_receptor,5147,293,123,170,160

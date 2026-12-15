@@ -4,7 +4,11 @@ Gubatan Lab analysis and figure repository for **Systems immunology reveals cell
 
 Jorge Canas and Yuxi Zhou contributed equally. John Gubatan is the senior author.
 
-## Status
+## Manuscript review · 15 December 2026
+
+[Browse the revised figures, legends and plotting code](review/mechanistic-figures-2026-12-15/) or [open the 18-page PDF](review/mechanistic-figures-2026-12-15/IBD_Interactome_Mechanistic_Figures.pdf). The review package is separate from the frozen analysis release. Run `python scripts/verify_review.py` to check its files and compare all 16 primary direct families with Tables S3 and S4.
+
+## Original release
 Private preparation version, 25 October 2026. This snapshot follows the canonical manuscript and narrative-ordered supplementary tables. The subsequent prose preview and rejected incremental analyses are not canonical and are excluded. No DOI, accession, validated biomarker or public data release is claimed.
 
 ## Study and evidence

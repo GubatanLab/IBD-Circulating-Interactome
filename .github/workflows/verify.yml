@@ -11,4 +11,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/verify_release.py
+      - run: python scripts/verify_review.py
       - run: python scripts/build_gallery.py

@@ -1,0 +1,3 @@
+# Preserve the exact mixed-platform source bytes used for provenance checks.
+analysis/** -text
+review/mechanistic-figures-2026-12-15/** -text
